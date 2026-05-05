@@ -1,0 +1,48 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #220f2a;
+    color: white;
+    padding: 200px;
+}
+
+.container {
+    margin-top: 100px;
+    margin: auto;
+    padding: 50px;
+    background: rgb(213, 76, 26);
+}
+
+h2 {
+    font-size: 60px;
+    margin: 20px;
+}
+#light {
+   width: 150px
+   margin 20px auto;
+   padding: 10px;
+   font-weight: bold;
+   border-radius: 10px;
+}
+
+.green {background: green;}
+.yellow {background: orange;}
+.red {background: red;}
+
+
+#status {
+    font-size: 18px;
+    margin: 10px;
+}
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
